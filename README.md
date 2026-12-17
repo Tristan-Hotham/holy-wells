@@ -57,3 +57,5 @@ Python 3 with numpy, scipy, shapely and pyproj (matplotlib for the figures). Set
 Hotham, T. (2026) *From Saint to Wish: mapping the holy and wishing wells of Britain and Ireland*. Zenodo. https://doi.org/10.5281/zenodo.23688019
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+[File-specific terms and current download](REUSE.md)
